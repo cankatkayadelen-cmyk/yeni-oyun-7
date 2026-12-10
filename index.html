@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Yeni Oyun 7 — Hikâye ve Konsept</title>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="ust">
+  <nav class="menu">
+    <a href="#giris">Giriş</a>
+    <a href="#oyun">Oyun</a>
+    <a href="#dunya">Dünya</a>
+    <a href="#hikayeler">Hikâyeler</a>
+    <a href="#karakterler">Karakterler</a>
+    <a href="#mekanlar">Mekânlar</a>
+    <a id="menu-diger" href="#diger">Diğer</a>
+  </nav>
+  <div class="ust-dugmeler">
+    <button id="dugme-gecmis" class="dugme sade">Geçmiş</button>
+    <button id="dugme-duzenle" class="dugme vurgu">Düzenle</button>
+    <a id="github-duzenle" class="dugme vurgu gizli" href="https://github.com/cankatkayadelen-cmyk/yeni-oyun-7/edit/main/icerik.json" target="_blank" rel="noopener">GitHub'da düzenle</a>
+    <a id="github-yukle" class="dugme sade gizli" href="https://github.com/cankatkayadelen-cmyk/yeni-oyun-7/upload/main/media/yuklenen" target="_blank" rel="noopener">Görsel yükle</a>
+    <a id="github-gecmis" class="dugme sade gizli" href="https://github.com/cankatkayadelen-cmyk/yeni-oyun-7/commits/main/icerik.json" target="_blank" rel="noopener">Geçmiş</a>
+    <button id="dugme-kaydet" class="dugme vurgu gizli">Kaydet</button>
+    <button id="dugme-vazgec" class="dugme sade gizli">Vazgeç</button>
+  </div>
+  <details id="statik-bilgi" class="statik-bilgi gizli">
+    <summary>Düzenleme bilgisi</summary>
+    <p>Düzenlemek için GitHub hesabın ve bu depoda ortak çalışan iznin olmalı. Kaydettikten ~1 dk sonra siteye yansır.</p>
+  </details>
+</header>
+
+<main>
+  <div id="icerik-hatasi" class="icerik-hatasi gizli" role="alert"></div>
+  <section id="giris" class="bolum kapak-bolumu"><div id="giris-ic"></div></section>
+
+  <section id="oyun" class="bolum">
+    <h2>Oyun</h2>
+    <div id="oyun-ic" class="maddeler"></div>
+  </section>
+
+  <section id="dunya" class="bolum">
+    <h2>Dünya</h2>
+    <div id="dunya-ic"></div>
+  </section>
+
+  <section id="hikayeler" class="bolum">
+    <h2>Hikâye seçenekleri</h2>
+    <p id="hikaye-notu" class="not-kutusu"></p>
+    <div id="hikaye-ic" class="kart-izgara"></div>
+    <div class="bolum-alti gizli-dugme"><button class="dugme sade" data-is="oge-ekle" data-liste="hikayeler">+ Hikâye ekle</button></div>
+  </section>
+
+  <section id="karakterler" class="bolum">
+    <h2>Karakterler</h2>
+    <div id="karakter-ic"></div>
+    <div class="bolum-alti gizli-dugme"><button class="dugme sade" data-is="oge-ekle" data-liste="karakterler">+ Karakter ekle</button></div>
+  </section>
+
+  <section id="mekanlar" class="bolum">
+    <h2>Mekânlar</h2>
+    <div id="mekan-filtre" class="filtreler"></div>
+    <div id="mekan-ic"></div>
+    <div class="bolum-alti gizli-dugme"><button class="dugme sade" data-is="oge-ekle" data-liste="mekanlar">+ Mekân ekle</button></div>
+  </section>
+
+  <section id="diger" class="bolum">
+    <h2>Diğer görseller</h2>
+    <p class="aciklama">Hiçbir bölüme atanmayan görseller ve arşiv. Silinmez.</p>
+    <div id="diger-ic" class="diger-izgara"></div>
+    <div class="bolum-alti gizli-dugme"><button class="dugme sade" data-is="diger-ekle">+ Görsel yükle</button></div>
+  </section>
+</main>
+
+<footer class="alt">
+  <span id="alt-bilgi"></span>
+  <span id="alt-mod">Yalnız yerel ağ · dış bağlantı yok</span>
+</footer>
+
+<div id="modal-kok" class="modal gizli"><div class="modal-ic"></div></div>
+<div id="lightbox" class="lightbox gizli">
+  <button class="lightbox-kapat dugme sade">Kapat ✕</button>
+  <img id="lightbox-img" alt="">
+  <a id="lightbox-orijinal" class="dugme vurgu" target="_blank" rel="noopener">Orijinali aç</a>
+</div>
+<div id="bildirim" class="bildirim gizli"></div>
+<input type="file" id="dosya-secici" accept=".jpg,.jpeg,.png,.webp" class="gizli">
+
+<script src="uygulama.js"></script>
+</body>
+</html>

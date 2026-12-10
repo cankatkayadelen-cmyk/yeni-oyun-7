@@ -1,0 +1,1051 @@
+{
+  "surum": 1,
+  "son_kayit": null,
+  "giris": {
+    "baslik": "Yeni Oyun 7",
+    "tanim": "Dinmeyen yağmurun altında dört kişilik bir bakım ekibi, paslı bir hidroelektrik ağını ayakta tutmak için her seferde su yükselmeden tahliye olmak zorunda — ve birbirinden sakladıkları yalanlarla.",
+    "kapak": {
+      "web": "media/web/oyun-fikri-7-02-servis-koprusu.jpg",
+      "kucuk": "media/kucuk/oyun-fikri-7-02-servis-koprusu.jpg",
+      "orijinal": "media/web/oyun-fikri-7-02-servis-koprusu.jpg"
+    }
+  },
+  "oyun": {
+    "maddeler": [
+      {
+        "baslik": "Tür",
+        "metin": "Gerçekçi 3B PvE tahliye oyunu; Unity 6, C# ve HDRP ile Windows PC. Islak beton, paslı metal, yosun ve sisli servis kanalları."
+      },
+      {
+        "baslik": "Kamera",
+        "metin": "55–60° eğik üstten bakış, dikey FOV 35–42°, 12–16 m takip mesafesi; operatör sarı yağmurluk ve turuncu çantayla okunur."
+      },
+      {
+        "baslik": "Döngü",
+        "metin": "Barakada hazırlan → servis köprüsünü geç → pompa deposunda konteyneri aç → röleyi çantana al → su yükselmeden tahliye ol. İlk sefer 8–12 dakika."
+      },
+      {
+        "baslik": "Ekip",
+        "metin": "1 oyuncu + 3 yapay zekâ operatör. Ekip birbirini korur, yerden kaldırır ve güvenli yere çeker; oynanan operatör ölürse kontrol canlı bir üyeye geçer."
+      },
+      {
+        "baslik": "Kalıcı ölüm",
+        "metin": "Ölen operatör ve taşıdığı eşya o oyunda kalıcı olarak kaybolur. Dördü de ölünce üs, depo, yükseltmeler ve görev ilerlemesi silinir; her şey baştan başlar."
+      },
+      {
+        "baslik": "İlk prototip",
+        "metin": "Silah, düşman ve dövüş yok. Tek tehlike köprüyü periyodik süpüren savak taşması: kapalı → uyarı → etkin → soğuma."
+      },
+      {
+        "baslik": "Envanter",
+        "metin": "Hücreli ızgara: çanta 6×5, sefer konteyneri 4×4, depo 8×8; döndürme, yığın kökeni ve sürümlü taşıma işlemleri."
+      }
+    ]
+  },
+  "dunya": {
+    "paragraflar": [
+      "Dağlık kıyı havzası: dinmeyen yağmur, sisli çam ormanı, doymuş yamaçlar. Yağmur felaketin ürünü değil, bölgenin kendi sert okyanus-dağ coğrafyası; oyun süresince yaşanan uzun yağış sezonu.",
+      "Terk edilmiş baraj, pompa ve savak ağı: +1,0–+3,0 su seviye cetvelleri, PUMP A-2 istasyonları, paslı servis köprüleri ve belirli aralıklarla açılan basınçlı savaklar. Çöküşten önce inşa edilen ağ bugün yamalarla yaşıyor.",
+      "B-3 bakım barakası: tek yatak, sıcak lamba, jeneratör ve tezgâh. Ekip sefer öncesi burada hazırlanır, tahliye sonrası ganimeti depoya aktarır.",
+      "Işık dili: dışarıda soğuk gri-mavi gün ışığı, içeride sıcak turuncu bakım lambası. Islak beton, pas, yosun ve su çizgileri sahnenin ortak dokusu."
+    ],
+    "gorseller": [
+      {
+        "web": "media/web/oyun-fikri-7-01-bakm-barakas.jpg",
+        "kucuk": "media/kucuk/oyun-fikri-7-01-bakm-barakas.jpg",
+        "orijinal": "media/web/oyun-fikri-7-01-bakm-barakas.jpg"
+      },
+      {
+        "web": "media/web/oyun-fikri-7-03-pompa-deposu.jpg",
+        "kucuk": "media/kucuk/oyun-fikri-7-03-pompa-deposu.jpg",
+        "orijinal": "media/web/oyun-fikri-7-03-pompa-deposu.jpg"
+      }
+    ]
+  },
+  "hikaye_notu": "Hikâye henüz seçilmedi.",
+  "hikayeler": [
+    {
+      "id": "B",
+      "ingilizce": "Dead Load",
+      "turkce": "Ölü Yük",
+      "puan": "9/10",
+      "onerilen": true,
+      "oncul": "Büyük güneş fırtınasının ardından şebekesi çöken bir kıyı havzasında, B-3 barakasına atanmış dört kişilik analog bakım ekibi, paslanan hidroelektrik otomasyonunu ayakta tutmak için yağmurun altına her çıkışında hem arızalı savaklarla hem de birbirinden sakladıkları yalanlarla yüzleşir.",
+      "kiyamet": "On dört yıl önce Carrington Olayı'nı aşan bir jeomanyetik fırtına, yer kaynaklı akımlarla Kuzey Yarımküre'nin ultra yüksek gerilim trafolarını aynı hafta yaktı; özel üretim trafoların yenilenmesi yıllar aldı. Su arıtma, soğuk zincir ve gübre çöktü; iki-üç yıl içinde merkezî devletler dağılıp yerel enerji-su idarelerine bölündü. Çöküşten önce inşa edilen hidroelektrik baraj ağı, kapalı çelik konteynerlerde korunan elektromekanik röleler ve analog şalt düzenekleri sayesinde ayakta kaldı. Yağmur felaketin sonucu değil, bölgenin kendi sert okyanus-dağ coğrafyası; su hem türbinlerin can damarı hem köprüleri süpüren ölümcül güç.",
+      "birliktelik": "Kıyı İdaresi, ağın tek kişinin yönetemeyeceği kadar ağır ve kırılgan olduğunu on dört yıllık kayıplardan sonra öğrendiği için B-3'e her vardiya dört farklı rolden (baş mühendis, şalt teknisyeni, güvenlik-sağlık, telsiz-izci) bir ekip atar. Haftalık telemetri onayı ancak dört imza/kod birlikte girildiğinde erzak vinçlerini indirir; biri eksilirse hem barajın şalt yükü hem de açlık kapıya dayanır.",
+      "gorsel": {
+        "web": "media/web/crew-members-in-yellow-raincoats-4186047b.jpg",
+        "kucuk": "media/kucuk/crew-members-in-yellow-raincoats-4186047b.jpg",
+        "orijinal": "media/web/crew-members-in-yellow-raincoats-4186047b.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/four-characters-in-yellow-raincoats-144f722d.jpg",
+          "kucuk": "media/kucuk/four-characters-in-yellow-raincoats-144f722d.jpg",
+          "orijinal": "media/web/four-characters-in-yellow-raincoats-144f722d.jpg"
+        },
+        {
+          "web": "media/web/four-characters-wearing-raincoat-4b3430f5.jpg",
+          "kucuk": "media/kucuk/four-characters-wearing-raincoat-4b3430f5.jpg",
+          "orijinal": "media/web/four-characters-wearing-raincoat-4b3430f5.jpg"
+        },
+        {
+          "web": "media/web/four-crew-members-in-raincoats-4692b6eb.jpg",
+          "kucuk": "media/kucuk/four-crew-members-in-raincoats-4692b6eb.jpg",
+          "orijinal": "media/web/four-crew-members-in-raincoats-4692b6eb.jpg"
+        },
+        {
+          "web": "media/web/four-expedition-crew-members-sta-f09cb613.jpg",
+          "kucuk": "media/kucuk/four-expedition-crew-members-sta-f09cb613.jpg",
+          "orijinal": "media/web/four-expedition-crew-members-sta-f09cb613.jpg"
+        },
+        {
+          "web": "media/web/four-expedition-crew-members-sta-f923b861.jpg",
+          "kucuk": "media/kucuk/four-expedition-crew-members-sta-f923b861.jpg",
+          "orijinal": "media/web/four-expedition-crew-members-sta-f923b861.jpg"
+        }
+      ]
+    },
+    {
+      "id": "A",
+      "ingilizce": "Wash Line",
+      "turkce": "Yıkama Hattı",
+      "puan": "7/10",
+      "onerilen": false,
+      "oncul": "Kıtlık suçlarından aynı karantina havzasına sürülen dört hükümlü, kişisel afları için yağmur altındaki yıkama tesislerini onarırken her kurtardıkları tarla karşılığında başka bir yerleşimin ekim hakkını yok eden sistemin kime hizmet edeceğine karar vermek zorunda kalır.",
+      "kiyamet": "Dokuz yıl önce buğday yanıklığı soyları ile Ug99 benzeri paslar birden fazla tahıl kuşağında aynı yıllarda ağır kayıp üretti; buğday ve arpa kayıpları gübre ve yakıt darboğazı, ihracat yasakları ve dar monokültürlerin kırılganlığıyla üst üste bindi. İlk yıl fiyat sistemi, ikinci yıl kentlerin gıda dağıtımı, dördüncü yıl merkezî yönetimler çöktü; nüfus dayanıklı yerel tahıllarla yaşayabilen ceplere çekildi. Çöküşten hemen önce yayla tohum bölgelerini korumak için bu havza suyla yıkama kuşağına çevrildi: kanallar, pompa istasyonları, dezenfeksiyon savakları ve paslı servis köprüleri. Dinmeyen yağmur kıyametin sebebi değil, bölgenin güçlenmiş yağış rejimi.",
+      "birliktelik": "Dördü de aynı kıtlık davasının farklı halkalarından hüküm giymiş ve dört kişi gerektiren B-3 yıkama vardiyasına atanmıştır: biri hattı okur, biri ağır şaltı kurar, biri biyolojik doğrulama yapar, biri taşkın rotasını açar. Bir kişi eksik dönerse bütün vardiyanın o seferki temel puanı silinir; tek kişilik \"başarı mührü\" ise kişisel affı hızlandırdığı için aynı turuncu çantanın kimin sırtında olacağı sürekli çatışma yaratır.",
+      "gorsel": {
+        "web": "media/web/four-convict-characters-lineup-s-5717bb79.jpg",
+        "kucuk": "media/kucuk/four-convict-characters-lineup-s-5717bb79.jpg",
+        "orijinal": "media/web/four-convict-characters-lineup-s-5717bb79.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/four-characters-in-raincoats-lineup-deccfec6.jpg",
+          "kucuk": "media/kucuk/four-characters-in-raincoats-lineup-deccfec6.jpg",
+          "orijinal": "media/web/four-characters-in-raincoats-lineup-deccfec6.jpg"
+        },
+        {
+          "web": "media/web/four-convict-characters-lineup-s-90553b68.jpg",
+          "kucuk": "media/kucuk/four-convict-characters-lineup-s-90553b68.jpg",
+          "orijinal": "media/web/four-convict-characters-lineup-s-90553b68.jpg"
+        },
+        {
+          "web": "media/web/four-convict-characters-lineup-s-94c8a560.jpg",
+          "kucuk": "media/kucuk/four-convict-characters-lineup-s-94c8a560.jpg",
+          "orijinal": "media/web/four-convict-characters-lineup-s-94c8a560.jpg"
+        },
+        {
+          "web": "media/web/four-convict-characters-lineup-s-d734b1ec.jpg",
+          "kucuk": "media/kucuk/four-convict-characters-lineup-s-d734b1ec.jpg",
+          "orijinal": "media/web/four-convict-characters-lineup-s-d734b1ec.jpg"
+        },
+        {
+          "web": "media/web/four-convict-characters-standing-5b8b20b2.jpg",
+          "kucuk": "media/kucuk/four-convict-characters-standing-5b8b20b2.jpg",
+          "orijinal": "media/web/four-convict-characters-standing-5b8b20b2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "ingilizce": "Sluice Watch",
+      "turkce": "Savak Nöbeti",
+      "puan": "7/10",
+      "onerilen": false,
+      "oncul": "Aynı taşkın gecesinde farklı yerlerde küçük ve savunulabilir kararlar veren dört eski görevli, bugün hâlâ birilerini kuru tutan savak kayıtlarını açtıkça felaketi tek bir emrin değil kendi seçimlerinin birleşerek yarattığını öğrenir.",
+      "kiyamet": "On bir yıl önce Kuzey Atlantik dolaşımının belirgin zayıflaması ve ısınan atmosfer, kıyı dağlarında aşırı yağış mevsimlerini sıklaştırdı; ardışık atmosferik nehirler doymuş yamaçları heyelanla ulaştırma hatlarından kopardı. İlk büyük taşkında enerji komitesi pompaları ve ana türbini korumak için suyu çevre mahallelere yöneltti; ertesi yıl bakım bütçesi ve yedek parça kaybı daha küçük selleri kalıcı göçe çevirdi. Beşinci yıl merkezî idare yalnız kayıt ve kota gönderen bir kabuğa dönüştü; havza, savakları elinde tutan barınaklar arasında bölündü. Eski devletin taşkın önleme ağı — pompalar, kanallar, servis köprüleri, su seviye cetvelleri — bakım çökünce yeni sınır sistemine dönüştü.",
+      "birliktelik": "Felaket gecesinden kalan dört yetki anahtarı — ölçüm, enerji, kurtarma ve harita — B-3'ün mekanik savak panosunda hâlâ ayrı kilitleri açar; hiçbir karakter tek başına bir havza değişikliği yapamaz. Pompa enerjisi ve erzak ancak dört haftalık saha raporu birleşince gelir; eski sistem, ortak suçlarının dört parçasını aynı masada tutmuştur.",
+      "gorsel": {
+        "web": "media/web/four-characters-in-raincoats-sta-3eeb13ed.jpg",
+        "kucuk": "media/kucuk/four-characters-in-raincoats-sta-3eeb13ed.jpg",
+        "orijinal": "media/web/four-characters-in-raincoats-sta-3eeb13ed.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/four-characters-in-raincoats-lineup-33f6958d.jpg",
+          "kucuk": "media/kucuk/four-characters-in-raincoats-lineup-33f6958d.jpg",
+          "orijinal": "media/web/four-characters-in-raincoats-lineup-33f6958d.jpg"
+        },
+        {
+          "web": "media/web/four-characters-in-raincoats-sta-ca37d5b1.jpg",
+          "kucuk": "media/kucuk/four-characters-in-raincoats-sta-ca37d5b1.jpg",
+          "orijinal": "media/web/four-characters-in-raincoats-sta-ca37d5b1.jpg"
+        },
+        {
+          "web": "media/web/four-characters-in-raincoats-sta-cbd1ec9f.jpg",
+          "kucuk": "media/kucuk/four-characters-in-raincoats-sta-cbd1ec9f.jpg",
+          "orijinal": "media/web/four-characters-in-raincoats-sta-cbd1ec9f.jpg"
+        },
+        {
+          "web": "media/web/game-character-lineup-sheet-7f2158b7.jpg",
+          "kucuk": "media/kucuk/game-character-lineup-sheet-7f2158b7.jpg",
+          "orijinal": "media/web/game-character-lineup-sheet-7f2158b7.jpg"
+        },
+        {
+          "web": "media/web/game-characters-lineup-sheet-a6155722.jpg",
+          "kucuk": "media/kucuk/game-characters-lineup-sheet-a6155722.jpg",
+          "orijinal": "media/web/game-characters-lineup-sheet-a6155722.jpg"
+        }
+      ]
+    }
+  ],
+  "karakterler": [
+    {
+      "id": "k1",
+      "grup": "B",
+      "isim": "Evan Yates",
+      "yas": 32,
+      "rol": "Doğaçlama Tamirci / Parça Yamayıcı",
+      "sebep": "Üç ay önce akıntıda ölen gerçek Sınıf-A Baş Mühendis Harold Sloane'un sarı yağmurluğunu, brövesini ve B-3 atanma emrini çaldı; sıradan göçmenlere kış tayını yok, yalnız sertifikalı bakım ekiplerine tam erzak ve dönem sonu yerleşim hakkı veriliyor. Merkezden gelen şalt testlerini geçip kimliğinin açığa çıkmasını önlemek için her seferde sahaya inip röle toplamak ve işi sahada gerçekten öğrenmek zorunda.",
+      "gerilim": "Gwen'in teknik sorularından köşe bucak kaçar ve boşluklarını bozuk şemalara yükler; Ray'in eski güvenlikçi sorgulamalarından tedirgin olur; Sadie'nin eski vardiya kayıtlarını kurcalamasının kendi yalanını patlatacağından korkar.",
+      "sir": "Gerçek Harold Sloane değil; üstelik gerçek mühendisi bulduğunda adam henüz son nefesini vermemişti — Evan onu savak taşkınından çıkarmaya cesaret edemeyip dalganın dönmesini bekledi ve brövesini aldı.",
+      "gorsel": {
+        "web": "media/web/man-in-yellow-raincoat-11dc0eee.jpg",
+        "kucuk": "media/kucuk/man-in-yellow-raincoat-11dc0eee.jpg",
+        "orijinal": "media/web/man-in-yellow-raincoat-11dc0eee.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/man-wearing-yellow-raincoat-studio-8de1d9f1.jpg",
+          "kucuk": "media/kucuk/man-wearing-yellow-raincoat-studio-8de1d9f1.jpg",
+          "orijinal": "media/web/man-wearing-yellow-raincoat-studio-8de1d9f1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "grup": "B",
+      "isim": "Gwen Carver",
+      "yas": 44,
+      "rol": "Şalt Uzmanı / Sistem Analisti",
+      "sebep": "Güneş fırtınası gecesi kendi istasyonunu şebekeden ayırırken aşırı yükü komşu kasabanın hastane trafosuna bindirip yaktı; o günden beri tek saplantısı analog şalt dengesini hatasız tutmak ve bir daha yanlış yük hesabı yapmamak. Her seferde sahadaki gerçek gerilim ve yük ölçümlerini kendi defterine işler; merkez emirleriyle gerçek akım arasındaki tutarsızlığı ilk fark eden odur.",
+      "gerilim": "Evan'ı gizlice test edip kukla gibi yönlendirmeye çalışır; Ray'in körü körüne merkeze bağlı emirlerine sertçe direnir; Sadie'nin şemaya uymayan keşif koşularını şebeke güvenliği için tehlikeli bulur.",
+      "sir": "Evan'ın gerçek Harold Sloane olmadığını ilk haftadan beri biliyor (gerçek Harold'ı fırtına öncesi eğitimlerden tanıyordu); ancak ihbar etmiyor, çünkü merkezden gerçek bir mühendis gelirse kendi eski yük-atma dosyasının açılmasından ve havzadaki kontrolünü yitirmesinden korkuyor.",
+      "gorsel": {
+        "web": "media/web/woman-character-concept-sheet-46c02091.jpg",
+        "kucuk": "media/kucuk/woman-character-concept-sheet-46c02091.jpg",
+        "orijinal": "media/web/woman-character-concept-sheet-46c02091.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/woman-character-concept-sheet-c2a5bec8.jpg",
+          "kucuk": "media/kucuk/woman-character-concept-sheet-c2a5bec8.jpg",
+          "orijinal": "media/web/woman-character-concept-sheet-c2a5bec8.jpg"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "grup": "B",
+      "isim": "Ray Chapman",
+      "yas": 51,
+      "rol": "Koruyucu / Saha Sağlıkçısı",
+      "sebep": "Kıyı İdaresi'nden aldığı gizli görevle, önceki bakım vardiyasının neden sustuğunu araştırmak ve havzadaki nadir analog röle stokunun dışarıdaki enkaz çetelerine kaçırılmasını önlemek için ekiptedir. Her seferde bir yandan arızayı giderirken bir yandan önceki vardiyanın izlerini ve kendi ekibindeki olası hainleri kollar.",
+      "gerilim": "Gwen'in merkez talimatlarını sorgulamasını sabotaj belirtisi sayar; Evan'ın brövesindeki tutarsızlıkları sessizce not eder; Sadie'nin gözetimden kaçan keşif koşularını disiplin sorunu olarak raporlar.",
+      "sir": "Kıyı İdaresi'ne şifreli rapor geçen gizli gözlemcidir; dağın öte yanına giden \"Öncelik-0\" gizli besleme hattının varlığını (ne ürettiğini tam bilmese de) bilen tek kişidir ve ekipten biri o hattı kurcalarsa seferi durdurma yetkisi taşır.",
+      "gorsel": {
+        "web": "media/web/game-character-concept-sheet-234b53fa.jpg",
+        "kucuk": "media/kucuk/game-character-concept-sheet-234b53fa.jpg",
+        "orijinal": "media/web/game-character-concept-sheet-234b53fa.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/game-character-concept-sheet-44127c22.jpg",
+          "kucuk": "media/kucuk/game-character-concept-sheet-44127c22.jpg",
+          "orijinal": "media/web/game-character-concept-sheet-44127c22.jpg"
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "grup": "B",
+      "isim": "Sadie Orton",
+      "yas": 29,
+      "rol": "İzci / Telsizci",
+      "sebep": "Önceki bakım vardiyasının üç yıl önce kaybolduğu gece kıyı kulesinde son sinyali dinleyen kişiydi; resmi rapor \"sel kazası\" dese de o yayında insan eliyle kapatılan bir şalt kilidinin sesini duydu ve kendi kasabasına söz verilen elektriğin 4 yıldır neden hiç gelmediğini öğrenmek için B-3'e yazıldı. Her seferde kör antenlerden eski vardiya kayıtlarını toplar.",
+      "gerilim": "Ray'in gözetiminden sürekli kaçar; Gwen'in \"önce baraj kararlılığı\" ısrarını donan kasabalara ihanet olarak görür; Evan'ın bilgisizliğine rağmen sahada kendini öne atmasıyla tuhaf bir yakınlık kursa da onun bir şey sakladığını sezer.",
+      "sir": "Karanlıkta kalan kıyı kasabalarının kendi mikro-şebekesini kurmaya çalışan sivil kaçakçı teknisyenleriyle gizli bir anlaşması vardır; her seferde fazladan söktüğü röle ve şemaları havzadaki ölü posta kutularına bırakır.",
+      "gorsel": {
+        "web": "media/web/woman-in-rain-gear-posing-b61e6511.jpg",
+        "kucuk": "media/kucuk/woman-in-rain-gear-posing-b61e6511.jpg",
+        "orijinal": "media/web/woman-in-rain-gear-posing-b61e6511.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/woman-in-raincoat-character-sheet-3b1fa9e0.jpg",
+          "kucuk": "media/kucuk/woman-in-raincoat-character-sheet-3b1fa9e0.jpg",
+          "orijinal": "media/web/woman-in-raincoat-character-sheet-3b1fa9e0.jpg"
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "grup": "A",
+      "isim": "Dana Sutton",
+      "yas": 37,
+      "rol": "İzci / Planlayıcı",
+      "sebep": "Kişisel af çetelesinde kalan günlerini düşürmenin tek yolu rota keşfi ve doğrulanmış parça teslimi; ilerledikçe eski dağıtım kayıtlarında kendi mühürlediği usulsüz kotanın izini bulmak ister. Harita okur, kilitli arşivleri çözer ve ekibin güvenli rotasını işaretler.",
+      "gerilim": "Laura onun sahte kayıtlarından şüphelenir, Brian onu \"kâğıtla insan öldürenlerden\" sayar, Cal ise geçmişini bildiği için onu açıkça tehdit eder.",
+      "sir": "Kıtlığın ilk yılında bir kooperatifin tahılını rüşvet karşılığı başka bölgeye yazması ve bunun yağmalama olarak görünen açlığa katkıda bulunmasıdır.",
+      "gorsel": {
+        "web": "media/web/woman-character-concept-sheet-50e14656.jpg",
+        "kucuk": "media/kucuk/woman-character-concept-sheet-50e14656.jpg",
+        "orijinal": "media/web/woman-character-concept-sheet-50e14656.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/woman-character-concept-sheet-8bbce2ca.jpg",
+          "kucuk": "media/kucuk/woman-character-concept-sheet-8bbce2ca.jpg",
+          "orijinal": "media/web/woman-character-concept-sheet-8bbce2ca.jpg"
+        }
+      ]
+    },
+    {
+      "id": "k6",
+      "grup": "A",
+      "isim": "Brian Eckert",
+      "yas": 46,
+      "rol": "Tamirci / Taşıyıcı",
+      "sebep": "Kendi affı bireyseldir fakat görev çetelesi ancak dört hükümlü de tahliye noktasına ulaştığında yazıldığı için ağır parçaları taşımak ve herkesi geri getirmek zorundadır; derin oyunda yaylanın kendisine el koyduğu değirmen takımını geri almak ister. Ağır yük taşır, röle ve vana takar, yere düşen ekip arkadaşını daha hızlı kaldırır.",
+      "gerilim": "Cal önceki ekibin kayıp üyelerinden birini tanır, Dana Brian'ın muhbirliğini kullanışlı bulur, Laura ise ondan laboratuvar pompalarını bozmasını isteyince aralarında amaç çatışması çıkar.",
+      "sir": "Önceki ceza ekibinin kaçış planını erzak karşılığı muhafızlara bildirmiş olmasıdır; kaçışta iki kişi ölmüştür.",
+      "gorsel": {
+        "web": "media/web/man-in-workwear-character-sheet-99387a94.jpg",
+        "kucuk": "media/kucuk/man-in-workwear-character-sheet-99387a94.jpg",
+        "orijinal": "media/web/man-in-workwear-character-sheet-99387a94.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/man-in-workwear-concept-sheet-707d926b.jpg",
+          "kucuk": "media/kucuk/man-in-workwear-concept-sheet-707d926b.jpg",
+          "orijinal": "media/web/man-in-workwear-concept-sheet-707d926b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "k7",
+      "grup": "A",
+      "isim": "Dr. Laura Eaton",
+      "yas": 41,
+      "rol": "Sağlıkçı / Örnek Uzmanı",
+      "sebep": "Af için değil, her seferde bozulan canlı örnekleri karşılaştırıp hangi direnç birleşiminin gerçekten işe yaradığını kanıtlamak için çıkar; yeni bölgeler açıldıkça deneyi büyür ve yanlış bir uygulamanın bir hasadı daha yakmasını önlemek ister. Yaraları stabilize eder, spor yükünü ölçer ve canlı ganimeti korur.",
+      "gerilim": "Dana'nın veri oynamasını kendi geçmişinin tekrarı sayar, Brian'ın kaba müdahalelerinin örnekleri bozmasından korkar, Cal'ın tohum kaçakçılığını bilimsel çeşitlilik kadar biyogüvenlik tehdidi görür.",
+      "sir": "Çöküşten önce sponsor baskısıyla başarısız bir fungisit denemesini olumlu raporlamasıdır.",
+      "gorsel": {
+        "web": "media/web/woman-character-concept-sheet-54f1a266.jpg",
+        "kucuk": "media/kucuk/woman-character-concept-sheet-54f1a266.jpg",
+        "orijinal": "media/web/woman-character-concept-sheet-54f1a266.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/woman-character-concept-sheet-a9fac778.jpg",
+          "kucuk": "media/kucuk/woman-character-concept-sheet-a9fac778.jpg",
+          "orijinal": "media/web/woman-character-concept-sheet-a9fac778.jpg"
+        }
+      ]
+    },
+    {
+      "id": "k8",
+      "grup": "A",
+      "isim": "Cal Avery",
+      "yas": 29,
+      "rol": "Hat Rehberi / Kurtarıcı",
+      "sebep": "Her sefer, daha önce sattığı fakat yerini yalnız kendisinin bildiği yerel tohum kasalarından birine ulaşma ve kişisel çetelesini doldurma fırsatıdır; ilerledikçe af yerine bu hatların kimin eline geçeceğini belirleme isteği ağır basar. Taşkın sırasında ip hattı kurar, kestirme bulur ve uzak düşen arkadaşları en hızlı kaldıran kişidir.",
+      "gerilim": "Dana ikisinin ortak suçunu saklamak ister, Brian onu eski ekibin ölümünden sorumlu tutar, Laura tohumları izinsiz taşımasına karşı çıkar.",
+      "sir": "Dana'nın usulsüz kotasında kaybolan tahılı çalan grubun kılavuzu olması ve çalınan yükün halka değil silahlı bir pazara gitmesidir.",
+      "gorsel": {
+        "web": "media/web/game-character-concept-sheet-design-8be2af0f.jpg",
+        "kucuk": "media/kucuk/game-character-concept-sheet-design-8be2af0f.jpg",
+        "orijinal": "media/web/game-character-concept-sheet-design-8be2af0f.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/man-character-concept-sheet-ce7c3232.jpg",
+          "kucuk": "media/kucuk/man-character-concept-sheet-ce7c3232.jpg",
+          "orijinal": "media/web/man-character-concept-sheet-ce7c3232.jpg"
+        }
+      ]
+    },
+    {
+      "id": "k9",
+      "grup": "C",
+      "isim": "Alice Yarrow",
+      "yas": 43,
+      "rol": "İzci / Ölçümcü",
+      "sebep": "B-3'ün drenajı her hafta yeni kalibrasyon ister; dışarı çıkmazsa baraka değil, bütün alt kanal yanlış cetvelle yönetilir. Su yükselişini okur, güvenli pencere çıkarır ve gizli ölçüm noktalarını bulur.",
+      "gerilim": "Mark'ın emir baskısını mazeret saymaz, Nina'nın saha tanıklığını kendi ölçümüne üstün tutmasına içerler, Toby'nin harita değişikliklerini teknik sabotaj görür.",
+      "sir": "Felaket gecesi eğilmiş +3,0 cetvelinin hatalı olduğunu anlamasına rağmen vardiya kapanmasın diye \"uygun\" imzası atmasıdır.",
+      "gorsel": {
+        "web": "media/web/woman-wearing-raincoat-character-e5a835e3.jpg",
+        "kucuk": "media/kucuk/woman-wearing-raincoat-character-e5a835e3.jpg",
+        "orijinal": "media/web/woman-wearing-raincoat-character-e5a835e3.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/woman-wearing-raincoat-holding-gear-7b4edd70.jpg",
+          "kucuk": "media/kucuk/woman-wearing-raincoat-holding-gear-7b4edd70.jpg",
+          "orijinal": "media/web/woman-wearing-raincoat-holding-gear-7b4edd70.jpg"
+        }
+      ]
+    },
+    {
+      "id": "k10",
+      "grup": "C",
+      "isim": "Mark Sawyer",
+      "yas": 48,
+      "rol": "Tamirci / Komuta Desteği",
+      "sebep": "Ana türbinin ürettiği güç bugün B-3 pompasını ve iki barınağın kış ısısını beslediği için her sefer röle ve şalt parçası toplar; görev derinleştikçe hangi yükün gerçekten zorunlu olduğunu öğrenmek ister. Röleleri kurar, ekip emirlerinin bekleme süresini kısaltır ve üs enerjisini yönetir.",
+      "gerilim": "Alice'i yanlış veri vermekle suçlar, Nina'nın kurtarma sapmasını disiplinsizlik sayar, Toby'nin siyasal talimatını kendi gecikmesine kalkan yapar.",
+      "sir": "Taşkın gecesi tahliye sirenini on yedi dakika ertelemiş olmasıdır; o sırada türbini korumuş, fakat kararını sonradan \"hat arızası\" diye kaydetmiştir.",
+      "gorsel": {
+        "web": "media/web/man-character-concept-sheet-views-5fd9c867.jpg",
+        "kucuk": "media/kucuk/man-character-concept-sheet-views-5fd9c867.jpg",
+        "orijinal": "media/web/man-character-concept-sheet-views-5fd9c867.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/man-in-workwear-character-concept-9dde1302.jpg",
+          "kucuk": "media/kucuk/man-in-workwear-character-concept-9dde1302.jpg",
+          "orijinal": "media/web/man-in-workwear-character-concept-9dde1302.jpg"
+        }
+      ]
+    },
+    {
+      "id": "k11",
+      "grup": "C",
+      "isim": "Nina Cole",
+      "yas": 35,
+      "rol": "Sağlıkçı / Kurtarıcı",
+      "sebep": "Her sefer eski tahliye istasyonlarındaki sedye, ilaç ve halat stoklarını getirir; daha derinde, o gece geride bıraktığı mahallelerin adlarını kayda geçirmek ister. Yaralıyı stabilize eder, su içinden sürükler ve geçici güvenli alan kurar.",
+      "gerilim": "Mark'ın insanları yük çizelgesi saymasına öfkelenir, Alice'in kesinlik iddiasına güvenmez, Toby'nin kaçak kampı haritadan silmiş olduğunu öğrenince onu affetmez.",
+      "sir": "Resmî kuzey rotasını bırakıp kaçak bir kampı kurtarmaya sapmış, bu yüzden güney tahliye iskelesine zamanında ulaşamamıştır; kurtardığı ve kaybettiği insan sayıları birbirine yakındır.",
+      "gorsel": {
+        "web": "media/web/woman-rescue-character-concept-s-561a2166.jpg",
+        "kucuk": "media/kucuk/woman-rescue-character-concept-s-561a2166.jpg",
+        "orijinal": "media/web/woman-rescue-character-concept-s-561a2166.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/woman-character-concept-sheet-0f163316.jpg",
+          "kucuk": "media/kucuk/woman-character-concept-sheet-0f163316.jpg",
+          "orijinal": "media/web/woman-character-concept-sheet-0f163316.jpg"
+        },
+        {
+          "web": "media/web/woman-game-character-concept-sheet-42386eb2.jpg",
+          "kucuk": "media/kucuk/woman-game-character-concept-sheet-42386eb2.jpg",
+          "orijinal": "media/web/woman-game-character-concept-sheet-42386eb2.jpg"
+        },
+        {
+          "web": "media/web/woman-rescue-character-concept-s-48b11517.jpg",
+          "kucuk": "media/kucuk/woman-rescue-character-concept-s-48b11517.jpg",
+          "orijinal": "media/web/woman-rescue-character-concept-s-48b11517.jpg"
+        }
+      ]
+    },
+    {
+      "id": "k12",
+      "grup": "C",
+      "isim": "Toby Upton",
+      "yas": 31,
+      "rol": "Rota Uzmanı / Taşıyıcı",
+      "sebep": "Savak değiştikçe eski tahliye yollarının hangisinin hâlâ var olduğunu doğrulamak için çıkar; her harita parçası bugünkü barınaklara satılabilen bir geçiş hakkıdır. Kestirme açar, ağır kayıt kasalarını taşır ve alternatif tahliye noktalarını etkinleştirir.",
+      "gerilim": "Alice onun haritalarına güvenmez, Mark onu asıl emir zinciri olarak görür, Nina ise kurtarma sapmasının sebebini onda bulur.",
+      "sir": "Felaketten önce kaçak yerleşimi resmî haritadan çıkarıp nüfus sayısını düşüren siyasi talimatı uygulamış olmasıdır; gece gelen su modeli o boş araziyi tampon alan saymıştır.",
+      "gorsel": {
+        "web": "media/web/man-in-yellow-raincoat-concepts-db72e638.jpg",
+        "kucuk": "media/kucuk/man-in-yellow-raincoat-concepts-db72e638.jpg",
+        "orijinal": "media/web/man-in-yellow-raincoat-concepts-db72e638.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/man-wearing-yellow-raincoat-e21a54b1.jpg",
+          "kucuk": "media/kucuk/man-wearing-yellow-raincoat-e21a54b1.jpg",
+          "orijinal": "media/web/man-wearing-yellow-raincoat-e21a54b1.jpg"
+        }
+      ]
+    }
+  ],
+  "bolgeler": [
+    "Üs ve çevresi",
+    "Baraj gövdesi ve savaklar",
+    "Tesis içleri",
+    "Kanallar, köprüler, tüneller",
+    "Orman, sırt ve ulaşım hatları",
+    "Terk edilmiş yerleşim ve kıyı"
+  ],
+  "mekanlar": [
+    {
+      "id": "m1",
+      "ad": "B-3 Bakım Barakası Avlusu",
+      "bolge": "Üs ve çevresi",
+      "etiket": "gündüz",
+      "olay": "Ekip sefer öncesi B-3 barakasının önünde toplanır, erzak kasalarından teçhizat alır ve kaygan drenaj çukurundan sakınarak vadiye açılan yola çıkar.",
+      "gorsel": {
+        "web": "media/web/operator-exploring-maintenance-s-a379c2f5.jpg",
+        "kucuk": "media/kucuk/operator-exploring-maintenance-s-a379c2f5.jpg",
+        "orijinal": "media/web/operator-exploring-maintenance-s-a379c2f5.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-exploring-maintenance-s-faa8c96a.jpg",
+          "kucuk": "media/kucuk/operator-exploring-maintenance-s-faa8c96a.jpg",
+          "orijinal": "media/web/operator-exploring-maintenance-s-faa8c96a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "ad": "B-3 Tamir ve Röle Atölyesi",
+      "bolge": "Üs ve çevresi",
+      "etiket": "gece",
+      "olay": "Toplanan bozuk röleler gece lambaları altında kalibre edilirken dar çelik tezgâhlar siper sunar, açık zemin ızgarası ve yağ sızıntısı dikkat gerektirir.",
+      "gorsel": {
+        "web": "media/web/operator-in-repair-workshop-0cd7f7a3.jpg",
+        "kucuk": "media/kucuk/operator-in-repair-workshop-0cd7f7a3.jpg",
+        "orijinal": "media/web/operator-in-repair-workshop-0cd7f7a3.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-in-repair-workshop-6c45a379.jpg",
+          "kucuk": "media/kucuk/operator-in-repair-workshop-6c45a379.jpg",
+          "orijinal": "media/web/operator-in-repair-workshop-6c45a379.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "ad": "Dizel Yedek Jeneratör Sahası",
+      "bolge": "Üs ve çevresi",
+      "etiket": "fırtına",
+      "olay": "Fırtına sırasında üssün enerjisini ayakta tutmak için transfer şalterine ulaşmak gerekir ancak su birikintisindeki kopuk kablolar yolu tehlikeye sokar.",
+      "gorsel": {
+        "web": "media/web/operator-near-generator-pad-ae6b9b0c.jpg",
+        "kucuk": "media/kucuk/operator-near-generator-pad-ae6b9b0c.jpg",
+        "orijinal": "media/web/operator-near-generator-pad-ae6b9b0c.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-near-generator-pad-in-2f686847.jpg",
+          "kucuk": "media/kucuk/operator-near-generator-pad-in-2f686847.jpg",
+          "orijinal": "media/web/operator-near-generator-pad-in-2f686847.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "ad": "Erzak Vinci ve Yükleme Rampası",
+      "bolge": "Üs ve çevresi",
+      "etiket": "alacakaranlık",
+      "olay": "Ağır mekanik parçalar yamaçtaki çelik vinçle yukarı çekilirken ekip beton blokların arkasından ilerler ve çökmüş dere kenarından uzak durur.",
+      "gorsel": {
+        "web": "media/web/operator-exploring-rusted-cargo-89f27f04.jpg",
+        "kucuk": "media/kucuk/operator-exploring-rusted-cargo-89f27f04.jpg",
+        "orijinal": "media/web/operator-exploring-rusted-cargo-89f27f04.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-near-cargo-winch-ramp-3a590964.jpg",
+          "kucuk": "media/kucuk/operator-near-cargo-winch-ramp-3a590964.jpg",
+          "orijinal": "media/web/operator-near-cargo-winch-ramp-3a590964.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "ad": "Üs Telsiz Direği ve Gözetleme Sırtı",
+      "bolge": "Üs ve çevresi",
+      "etiket": "sis",
+      "olay": "Yoğun sisin içindeki kayalık sırta tırmanan ekip, kopuk gergi halatları ve uçurum kenarı arasında telsiz röle kutusunu devreye alır.",
+      "gorsel": {
+        "web": "media/web/operator-exploring-rocky-radio-o-de0b8d7c.jpg",
+        "kucuk": "media/kucuk/operator-exploring-rocky-radio-o-de0b8d7c.jpg",
+        "orijinal": "media/web/operator-exploring-rocky-radio-o-de0b8d7c.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-near-cliff-radio-mast-98a9fe6c.jpg",
+          "kucuk": "media/kucuk/operator-near-cliff-radio-mast-98a9fe6c.jpg",
+          "orijinal": "media/web/operator-near-cliff-radio-mast-98a9fe6c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "ad": "Ana Baraj Sırtı Geçidi",
+      "bolge": "Baraj gövdesi ve savaklar",
+      "etiket": "sis",
+      "olay": "Barajın üstünden karşı yakaya uzanan bu geçitte ekip, kablo makaralarının ardında ilerleyip kırık korkuluklu uçurum kenarından kaçınarak kontrol kulübesine ulaşır.",
+      "gorsel": {
+        "web": "media/web/operator-approaching-gatehouse-o-5dc9c022.jpg",
+        "kucuk": "media/kucuk/operator-approaching-gatehouse-o-5dc9c022.jpg",
+        "orijinal": "media/web/operator-approaching-gatehouse-o-5dc9c022.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-walking-on-dam-road-4cdd714f.jpg",
+          "kucuk": "media/kucuk/operator-walking-on-dam-road-4cdd714f.jpg",
+          "orijinal": "media/web/operator-walking-on-dam-road-4cdd714f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "ad": "Taşkın Dolusavak Basamakları",
+      "bolge": "Baraj gövdesi ve savaklar",
+      "etiket": "taşkın",
+      "olay": "Taşkın sırasında köpüren dolusavak yanındaki bakım basamaklarından inen ekip, su yükselmeden akış ölçer istasyonundaki röleyi sökmek zorundadır.",
+      "gorsel": {
+        "web": "media/web/operator-inspecting-flooded-conc-f863a343.jpg",
+        "kucuk": "media/kucuk/operator-inspecting-flooded-conc-f863a343.jpg",
+        "orijinal": "media/web/operator-inspecting-flooded-conc-f863a343.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-inspecting-flooded-dam-6a94b7cf.jpg",
+          "kucuk": "media/kucuk/operator-inspecting-flooded-dam-6a94b7cf.jpg",
+          "orijinal": "media/web/operator-inspecting-flooded-dam-6a94b7cf.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "ad": "Radyal Kapak Vinç Mekanizması",
+      "bolge": "Baraj gövdesi ve savaklar",
+      "etiket": "gece",
+      "olay": "Dev savak kapaklarını tutan karanlık dişli galerisinde yalnızca bakım lambaları yanar; ekip yağlı zeminde açık kapak boşluğuna düşmeden fren kolunu kilitler.",
+      "gorsel": {
+        "web": "media/web/operator-examining-manual-brake-fb64a1cc.jpg",
+        "kucuk": "media/kucuk/operator-examining-manual-brake-fb64a1cc.jpg",
+        "orijinal": "media/web/operator-examining-manual-brake-fb64a1cc.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-inspecting-spillway-gat-48e14185.jpg",
+          "kucuk": "media/kucuk/operator-inspecting-spillway-gat-48e14185.jpg",
+          "orijinal": "media/web/operator-inspecting-spillway-gat-48e14185.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "ad": "Su Alma Giriş Kulesi",
+      "bolge": "Baraj gövdesi ve savaklar",
+      "etiket": "fırtına",
+      "olay": "Fırtınalı rezervuarın ortasındaki giriş kulesine hasarlı köprüden geçilir; altta girdaplı su çekimi uğuldarken ızgara kontrol kutusundan parça alınır.",
+      "gorsel": {
+        "web": "media/web/operator-crossing-bridge-in-storm-a9de7bdd.jpg",
+        "kucuk": "media/kucuk/operator-crossing-bridge-in-storm-a9de7bdd.jpg",
+        "orijinal": "media/web/operator-crossing-bridge-in-storm-a9de7bdd.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-crossing-bridge-in-storm-86392207.jpg",
+          "kucuk": "media/kucuk/operator-crossing-bridge-in-storm-86392207.jpg",
+          "orijinal": "media/web/operator-crossing-bridge-in-storm-86392207.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m10",
+      "ad": "Baraj Rezervuarı Kıyı İskelesi",
+      "bolge": "Baraj gövdesi ve savaklar",
+      "etiket": "gündüz",
+      "olay": "Rezervuar kıyısındaki eğimli bakım iskelesinde ekip, paslı şamandıraların arasından ilerleyip kaygan yosunlu eğime kapılmadan dalgıç dolabından parça toplar.",
+      "gorsel": {
+        "web": "media/web/operator-exploring-rainy-reservo-90d0f99b.jpg",
+        "kucuk": "media/kucuk/operator-exploring-rainy-reservo-90d0f99b.jpg",
+        "orijinal": "media/web/operator-exploring-rainy-reservo-90d0f99b.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-exploring-wet-concrete-c92fe89e.jpg",
+          "kucuk": "media/kucuk/operator-exploring-wet-concrete-c92fe89e.jpg",
+          "orijinal": "media/web/operator-exploring-wet-concrete-c92fe89e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "ad": "Ana Türbin Salonu",
+      "bolge": "Tesis içleri",
+      "etiket": "alacakaranlık",
+      "olay": "Devasa paslı türbinlerin dizildiği salonda ekip, alt kattaki su dolu çark çukuruna yaklaşmadan ana röle panosuna ulaşıp çekirdek modülü çıkarır.",
+      "gorsel": {
+        "web": "media/web/operator-exploring-abandoned-tur-09803ef0.jpg",
+        "kucuk": "media/kucuk/operator-exploring-abandoned-tur-09803ef0.jpg",
+        "orijinal": "media/web/operator-exploring-abandoned-tur-09803ef0.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-exploring-abandoned-tur-97bf8e79.jpg",
+          "kucuk": "media/kucuk/operator-exploring-abandoned-tur-97bf8e79.jpg",
+          "orijinal": "media/web/operator-exploring-abandoned-tur-97bf8e79.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "ad": "Analog Kumanda ve Şalt Odası",
+      "bolge": "Tesis içleri",
+      "etiket": "gece",
+      "olay": "Kadranlı panolarla dolu gece sessizliğindeki kumanda odasında tek masa lambası ana röleyi gösterir, su basmış açık kablo kanalı geçişi zorlaştırır.",
+      "gorsel": {
+        "web": "media/web/operator-exploring-flooded-contr-53c14b63.jpg",
+        "kucuk": "media/kucuk/operator-exploring-flooded-contr-53c14b63.jpg",
+        "orijinal": "media/web/operator-exploring-flooded-contr-53c14b63.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-exploring-flooded-contr-95400c58.jpg",
+          "kucuk": "media/kucuk/operator-exploring-flooded-contr-95400c58.jpg",
+          "orijinal": "media/web/operator-exploring-flooded-contr-95400c58.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "ad": "Yüksek Gerilim Trafo Sahası",
+      "bolge": "Tesis içleri",
+      "etiket": "fırtına",
+      "olay": "Fırtına altında dev trafoların arasındaki çakıllı koridordan ilerleyen ekip, kırık izolatörler ve su birikintilerindeki ark tehlikesini aşarak yedek röle kabinine ulaşır.",
+      "gorsel": {
+        "web": "media/web/operator-walking-in-rain-63ab8e23.jpg",
+        "kucuk": "media/kucuk/operator-walking-in-rain-63ab8e23.jpg",
+        "orijinal": "media/web/operator-walking-in-rain-63ab8e23.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-walking-in-transformer-591da9a9.jpg",
+          "kucuk": "media/kucuk/operator-walking-in-transformer-591da9a9.jpg",
+          "orijinal": "media/web/operator-walking-in-transformer-591da9a9.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m14",
+      "ad": "Yeraltı Vana ve Basınç Odası",
+      "bolge": "Tesis içleri",
+      "etiket": "taşkın",
+      "olay": "Patlak contalardan fışkıran su yeraltı odasını hızla doldururken ekip, yükseltilmiş ızgara köprüden geçip basınç kesme vanasını kapatmak zorundadır.",
+      "gorsel": {
+        "web": "media/web/operator-escaping-flooded-valve-c2783a6a.jpg",
+        "kucuk": "media/kucuk/operator-escaping-flooded-valve-c2783a6a.jpg",
+        "orijinal": "media/web/operator-escaping-flooded-valve-c2783a6a.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-escaping-flooding-valve-80a33246.jpg",
+          "kucuk": "media/kucuk/operator-escaping-flooding-valve-80a33246.jpg",
+          "orijinal": "media/web/operator-escaping-flooding-valve-80a33246.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "ad": "Cebri Boru Eğimli Galerisi",
+      "bolge": "Tesis içleri",
+      "etiket": "gündüz",
+      "olay": "Dev çelik cebri boruların indiği eğimli galeride ekip, merdiven boyunca akan şiddetli suya direnerek sensör kutusundaki şifreli röleyi toplar.",
+      "gorsel": {
+        "web": "media/web/operator-inspecting-water-pipes-afca024d.jpg",
+        "kucuk": "media/kucuk/operator-inspecting-water-pipes-afca024d.jpg",
+        "orijinal": "media/web/operator-inspecting-water-pipes-afca024d.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-inspecting-water-pipes-ddcbc9c8.jpg",
+          "kucuk": "media/kucuk/operator-inspecting-water-pipes-ddcbc9c8.jpg",
+          "orijinal": "media/web/operator-inspecting-water-pipes-ddcbc9c8.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m16",
+      "ad": "Su Basmış Servis Tüneli",
+      "bolge": "Kanallar, köprüler, tüneller",
+      "etiket": "gece",
+      "olay": "İki tesisi yeraltından bağlayan karanlık servis tünelinde ekip, çökmüş kaldırım boşluğunu atlayıp duvar boyundaki acil röle kutusuna erişir.",
+      "gorsel": {
+        "web": "media/web/operator-navigating-flooded-util-70b4fd65.jpg",
+        "kucuk": "media/kucuk/operator-navigating-flooded-util-70b4fd65.jpg",
+        "orijinal": "media/web/operator-navigating-flooded-util-70b4fd65.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-walking-in-utility-tunnel-2f46aa4e.jpg",
+          "kucuk": "media/kucuk/operator-walking-in-utility-tunnel-2f46aa4e.jpg",
+          "orijinal": "media/web/operator-walking-in-utility-tunnel-2f46aa4e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m17",
+      "ad": "Beton Drenaj Menfezi Kavşağı",
+      "bolge": "Kanallar, köprüler, tüneller",
+      "etiket": "taşkın",
+      "olay": "Üç drenaj kanalının birleştiği taşkın kavşağında ekip, girdaplı menfez ağzına kapılmadan duvar üstünden geçip ızgara kilit kutusunu açar.",
+      "gorsel": {
+        "web": "media/web/operator-navigating-flood-culver-cde44d14.jpg",
+        "kucuk": "media/kucuk/operator-navigating-flood-culver-cde44d14.jpg",
+        "orijinal": "media/web/operator-navigating-flood-culver-cde44d14.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-navigating-flooded-conc-43e75481.jpg",
+          "kucuk": "media/kucuk/operator-navigating-flooded-conc-43e75481.jpg",
+          "orijinal": "media/web/operator-navigating-flooded-conc-43e75481.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m18",
+      "ad": "Yosunlu Balık Merdiveni Basamakları",
+      "bolge": "Kanallar, köprüler, tüneller",
+      "etiket": "gündüz",
+      "olay": "Köpüklü akıntının basamak basamak indiği balık geçidinde ekip, zikzak servis kaldırımından geçip su kayıt dolabındaki yedek devreyi alır.",
+      "gorsel": {
+        "web": "media/web/operator-descending-rainy-concre-fec3cfa1.jpg",
+        "kucuk": "media/kucuk/operator-descending-rainy-concre-fec3cfa1.jpg",
+        "orijinal": "media/web/operator-descending-rainy-concre-fec3cfa1.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-exploring-rainy-concret-e7903450.jpg",
+          "kucuk": "media/kucuk/operator-exploring-rainy-concret-e7903450.jpg",
+          "orijinal": "media/web/operator-exploring-rainy-concret-e7903450.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m19",
+      "ad": "Paslı Çelik Asma Servis Köprüsü",
+      "bolge": "Kanallar, köprüler, tüneller",
+      "etiket": "sis",
+      "olay": "Derin kanyonun üzerinde sisle kaplı dar asma köprüden geçen ekip, eksik ızgara plakalarını aşarak karşı ayaktaki sinyal kutusuna ulaşır.",
+      "gorsel": {
+        "web": "media/web/operator-crossing-suspension-bridge-181d794d.jpg",
+        "kucuk": "media/kucuk/operator-crossing-suspension-bridge-181d794d.jpg",
+        "orijinal": "media/web/operator-crossing-suspension-bridge-181d794d.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/person-crossing-suspension-footb-c8da78b6.jpg",
+          "kucuk": "media/kucuk/person-crossing-suspension-footb-c8da78b6.jpg",
+          "orijinal": "media/web/person-crossing-suspension-footb-c8da78b6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m20",
+      "ad": "Ana Sulama Kanalı Kapakları",
+      "bolge": "Kanallar, köprüler, tüneller",
+      "etiket": "alacakaranlık",
+      "olay": "Alacakaranlıkta çift şeritli beton kanalın üstündeki çelik geçitten yürüyen ekip, açık savak yarığından sakınarak yedek dişli sandığını boşaltır.",
+      "gorsel": {
+        "web": "media/web/operator-crossing-bridge-near-sl-ea3bb245.jpg",
+        "kucuk": "media/kucuk/operator-crossing-bridge-near-sl-ea3bb245.jpg",
+        "orijinal": "media/web/operator-crossing-bridge-near-sl-ea3bb245.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-near-concrete-sluice-gates-211ae234.jpg",
+          "kucuk": "media/kucuk/operator-near-concrete-sluice-gates-211ae234.jpg",
+          "orijinal": "media/web/operator-near-concrete-sluice-gates-211ae234.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m21",
+      "ad": "Heyelanla Kesilmiş Orman Servis Yolu",
+      "bolge": "Orman, sırt ve ulaşım hatları",
+      "etiket": "gündüz",
+      "olay": "Çamur ve devrilmiş çamların kestiği dağ yolunda ekip, terk edilmiş bakım kamyonetini siper alıp kayan yamaç kenarından düşmüş malzeme kasasını kurtarır.",
+      "gorsel": {
+        "web": "media/web/operator-navigating-muddy-mounta-e7979ccb.jpg",
+        "kucuk": "media/kucuk/operator-navigating-muddy-mounta-e7979ccb.jpg",
+        "orijinal": "media/web/operator-navigating-muddy-mounta-e7979ccb.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-navigating-muddy-mounta-e9214154.jpg",
+          "kucuk": "media/kucuk/operator-navigating-muddy-mounta-e9214154.jpg",
+          "orijinal": "media/web/operator-navigating-muddy-mounta-e9214154.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m22",
+      "ad": "Taş ve Çelik Demiryolu Viyadüğü",
+      "bolge": "Orman, sırt ve ulaşım hatları",
+      "etiket": "sis",
+      "olay": "Sisin içindeki eski inşaat viyadüğünde raylar boyunca ilerleyen ekip, paslı vagonun içindeki ekipman sandığını alıp çökmüş köprü aralığından geri döner.",
+      "gorsel": {
+        "web": "media/web/operator-exploring-abandoned-rai-f636b125.jpg",
+        "kucuk": "media/kucuk/operator-exploring-abandoned-rai-f636b125.jpg",
+        "orijinal": "media/web/operator-exploring-abandoned-rai-f636b125.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-exploring-abandoned-rai-327673f8.jpg",
+          "kucuk": "media/kucuk/operator-exploring-abandoned-rai-327673f8.jpg",
+          "orijinal": "media/web/operator-exploring-abandoned-rai-327673f8.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m23",
+      "ad": "Sis İçindeki Yüksek Gerilim Direkleri",
+      "bolge": "Orman, sırt ve ulaşım hatları",
+      "etiket": "sis",
+      "olay": "Çam ormanındaki dev elektrik direğinin dibinde ekip, beton kaidenin ardından ilerleyip kopuk gerilmiş tellere takılmadan hat bakım sandığına ulaşır.",
+      "gorsel": {
+        "web": "media/web/operator-exploring-misty-coastal-afbc1dc4.jpg",
+        "kucuk": "media/kucuk/operator-exploring-misty-coastal-afbc1dc4.jpg",
+        "orijinal": "media/web/operator-exploring-misty-coastal-afbc1dc4.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-investigating-repair-chest-99035a34.jpg",
+          "kucuk": "media/kucuk/operator-investigating-repair-chest-99035a34.jpg",
+          "orijinal": "media/web/operator-investigating-repair-chest-99035a34.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m24",
+      "ad": "Terk Edilmiş Dağ Teleferik İstasyonu",
+      "bolge": "Orman, sırt ve ulaşım hatları",
+      "etiket": "gece",
+      "olay": "Vadiye bakan karanlık teleferik terasında ekip, asılı paslı kabinin ardından geçip açık kabin çukuruna düşmeden kumanda masasındaki röleyi söker.",
+      "gorsel": {
+        "web": "media/web/operator-at-abandoned-cable-station-f0c1bd79.jpg",
+        "kucuk": "media/kucuk/operator-at-abandoned-cable-station-f0c1bd79.jpg",
+        "orijinal": "media/web/operator-at-abandoned-cable-station-f0c1bd79.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-near-cable-car-station-ebeac7ce.jpg",
+          "kucuk": "media/kucuk/operator-near-cable-car-station-ebeac7ce.jpg",
+          "orijinal": "media/web/operator-near-cable-car-station-ebeac7ce.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m25",
+      "ad": "Sırt Üstü Röle ve Meteoroloji İstasyonu",
+      "bolge": "Orman, sırt ve ulaşım hatları",
+      "etiket": "fırtına",
+      "olay": "Fırtınalı dağ sırtındaki beton kulübeye tırmanan ekip, taş duvarı siper alıp kırık korkuluklu uçurum kenarında sinyal kayıt ünitesini kurtarır.",
+      "gorsel": {
+        "web": "media/web/operator-at-relay-outpost-storm-e9997797.jpg",
+        "kucuk": "media/kucuk/operator-at-relay-outpost-storm-e9997797.jpg",
+        "orijinal": "media/web/operator-at-relay-outpost-storm-e9997797.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-at-weather-relay-outpost-8355da99.jpg",
+          "kucuk": "media/kucuk/operator-at-weather-relay-outpost-8355da99.jpg",
+          "orijinal": "media/web/operator-at-weather-relay-outpost-8355da99.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m26",
+      "ad": "Rezervuara Gömülmüş Eski Köy Meydanı",
+      "bolge": "Terk edilmiş yerleşim ve kıyı",
+      "etiket": "taşkın",
+      "olay": "Yükselen baraj sularının yuttuğu taş köyde ekip, duvar üstü tahta köprülerden yürüyerek sular tamamen basmadan yüksek terastaki erzak deposuna yetişir.",
+      "gorsel": {
+        "web": "media/web/character-traversing-flooded-sto-9ec01918.jpg",
+        "kucuk": "media/kucuk/character-traversing-flooded-sto-9ec01918.jpg",
+        "orijinal": "media/web/character-traversing-flooded-sto-9ec01918.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-navigating-flooded-ston-ad2a9017.jpg",
+          "kucuk": "media/kucuk/operator-navigating-flooded-ston-ad2a9017.jpg",
+          "orijinal": "media/web/operator-navigating-flooded-ston-ad2a9017.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m27",
+      "ad": "Kıyı Tahliye İstasyonu ve Bot İskelesi",
+      "bolge": "Terk edilmiş yerleşim ve kıyı",
+      "etiket": "alacakaranlık",
+      "olay": "Seferin sonunda ekip, konteynerlerin arasından hızla geçip çökmüş yan iskeleden uzak durarak turuncu işaret lambalı tahliye rıhtımına ulaşır.",
+      "gorsel": {
+        "web": "media/web/operator-at-coastal-extraction-dock-773e3721.jpg",
+        "kucuk": "media/kucuk/operator-at-coastal-extraction-dock-773e3721.jpg",
+        "orijinal": "media/web/operator-at-coastal-extraction-dock-773e3721.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-escaping-along-coastal-9948922f.jpg",
+          "kucuk": "media/kucuk/operator-escaping-along-coastal-9948922f.jpg",
+          "orijinal": "media/web/operator-escaping-along-coastal-9948922f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m28",
+      "ad": "Paslı Kıyı Liman Vinci ve Rıhtım",
+      "bolge": "Terk edilmiş yerleşim ve kıyı",
+      "etiket": "sis",
+      "olay": "Yoğun sisin sardığı eski ağır yük rıhtımında ekip, çelik bobinlerin ardında ilerleyip kırık rıhtım kenarından sakınarak vinç kontrol kabinine tırmanır.",
+      "gorsel": {
+        "web": "media/web/operator-exploring-derelict-coas-9790537f.jpg",
+        "kucuk": "media/kucuk/operator-exploring-derelict-coas-9790537f.jpg",
+        "orijinal": "media/web/operator-exploring-derelict-coas-9790537f.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-standing-on-coastal-quay-e623b9fa.jpg",
+          "kucuk": "media/kucuk/operator-standing-on-coastal-quay-e623b9fa.jpg",
+          "orijinal": "media/web/operator-standing-on-coastal-quay-e623b9fa.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m29",
+      "ad": "Arıtma Tesisi Çökeltme Havuzları",
+      "bolge": "Terk edilmiş yerleşim ve kıyı",
+      "etiket": "taşkın",
+      "olay": "Taşarak köprücükleri basan çamurlu arıtma havuzlarının üstünden geçen ekip, sıyırıcı kolların yanından dolanıp numune kulübesindeki yedek röleyi alır.",
+      "gorsel": {
+        "web": "media/web/operator-exploring-flooded-water-3f8d3c1f.jpg",
+        "kucuk": "media/kucuk/operator-exploring-flooded-water-3f8d3c1f.jpg",
+        "orijinal": "media/web/operator-exploring-flooded-water-3f8d3c1f.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-navigating-flooded-wate-db265f51.jpg",
+          "kucuk": "media/kucuk/operator-navigating-flooded-wate-db265f51.jpg",
+          "orijinal": "media/web/operator-navigating-flooded-wate-db265f51.jpg"
+        }
+      ]
+    },
+    {
+      "id": "m30",
+      "ad": "Kıyı Yamacı Acil Durum Sığınağı",
+      "bolge": "Terk edilmiş yerleşim ve kıyı",
+      "etiket": "gece",
+      "olay": "Kayalığa gömülü sığınak avlusunda gece lambaları altında ilerleyen ekip, tıkanmış giderden dolan derin su havuzunu aşarak ağır kapı konsolunu açar.",
+      "gorsel": {
+        "web": "media/web/operator-approaching-bunker-door-69a5a371.jpg",
+        "kucuk": "media/kucuk/operator-approaching-bunker-door-69a5a371.jpg",
+        "orijinal": "media/web/operator-approaching-bunker-door-69a5a371.jpg"
+      },
+      "varyantlar": [
+        {
+          "web": "media/web/operator-entering-bunker-in-rain-6006bdc4.jpg",
+          "kucuk": "media/kucuk/operator-entering-bunker-in-rain-6006bdc4.jpg",
+          "orijinal": "media/web/operator-entering-bunker-in-rain-6006bdc4.jpg"
+        }
+      ]
+    }
+  ],
+  "diger": []
+}
